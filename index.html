@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlogWedeiy | Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-[#fff5f6] text-slate-800">
+    <nav
+      class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-pink-50"
+    >
+      <div
+        class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-xl font-bold text-rose-500 tracking-tighter">
+          BlogWedeiy
+        </h1>
+
+        <button
+          id="menu-btn"
+          class="md:hidden p-2 text-slate-600 hover:text-rose-500 transition-colors focus:outline-none"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+
+        <div class="hidden md:flex space-x-2">
+          <a
+            href="beranda.html"
+            class="px-4 py-2 text-slate-500 hover:text-rose-500 transition text-sm font-medium"
+            >Beranda</a
+          >
+          <a
+            href="index.html"
+            class="px-4 py-2 bg-rose-500 text-white rounded-full text-sm font-medium shadow-sm shadow-rose-200"
+            >Blog</a
+          >
+          <a
+            href="cv.html"
+            class="px-4 py-2 text-slate-500 hover:text-rose-500 transition text-sm font-medium"
+            >CV</a
+          >
+          <a
+            href="contact.html"
+            class="px-4 py-2 text-slate-500 hover:text-rose-500 transition text-sm font-medium"
+            >Kontak</a
+          >
+        </div>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white border-t border-pink-50 overflow-hidden transition-all duration-300"
+      >
+        <div class="px-4 py-4 flex flex-col space-y-3">
+          <a
+            href="beranda.html"
+            class="text-slate-600 hover:text-rose-500 font-medium py-2 border-b border-pink-50"
+            >Beranda</a
+          >
+          <a
+            href="index.html"
+            class="text-rose-500 font-bold py-2 border-b border-pink-50"
+            >Blog</a
+          >
+          <a
+            href="cv.html"
+            class="text-slate-600 hover:text-rose-500 font-medium py-2 border-b border-pink-50"
+            >CV</a
+          >
+          <a
+            href="contact.html"
+            class="text-slate-600 hover:text-rose-500 font-medium py-2"
+            >Kontak</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-16">
+      <section class="mb-24">
+        <div
+          class="flex flex-col md:flex-row items-center md:items-start gap-12"
+        >
+          <div class="relative flex-shrink-0">
+            <div
+              class="w-56 h-56 bg-rose-200 rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl rotate-3 relative z-10"
+            >
+              <img
+                src="Galeri/WedeProfil.jpeg"
+                alt="Profile Wedelia"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div
+              class="absolute inset-0 bg-pink-200 rounded-[3rem] -rotate-6 scale-95 opacity-50"
+            ></div>
+          </div>
+
+          <div class="flex flex-col gap-6 text-center md:text-left">
+            <div>
+              <span
+                class="inline-block px-4 py-1.5 bg-rose-100 text-rose-600 text-[10px] font-extrabold rounded-full uppercase tracking-[0.2em] mb-4"
+              >
+                Mahasiswa Pendidikan Komputer
+              </span>
+              <h2
+                class="text-5xl md:text-6xl font-black text-slate-900 leading-[1.1]"
+              >
+                Haii, Saya <br />
+                <span class="text-rose-500">Wedelia Egy Azzahra.</span>
+              </h2>
+            </div>
+            <div class="relative">
+              <div
+                class="hidden md:block absolute left-[-24px] top-0 bottom-0 w-1 bg-gradient-to-b from-rose-400 to-transparent rounded-full"
+              ></div>
+              <p
+                class="text-xl text-slate-600 leading-relaxed italic font-medium max-w-xl"
+              >
+                "Di halaman ini saya ingin berbagi beberapa foto yang saya
+                ambil."
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="flex items-center justify-between mb-10">
+        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">
+          Galeri Foto~
+        </h2>
+        <div
+          class="h-[2px] flex-grow ml-8 bg-gradient-to-r from-pink-200 to-transparent"
+        ></div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        <div
+          class="group bg-white p-4 rounded-[2.5rem] border border-pink-50 shadow-sm hover:shadow-2xl hover:shadow-rose-100 transition-all duration-500 hover:-translate-y-3"
+        >
+          <div
+            class="aspect-square bg-rose-100 rounded-[2rem] mb-5 overflow-hidden"
+          >
+            <img
+              src="Galeri/sore.jpeg"
+              alt="sore"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+          <h3 class="font-bold text-slate-800 px-2 text-lg">Sore</h3>
+          <p class="text-xs text-slate-500 px-2 pb-2">Foto sore.</p>
+        </div>
+
+        <div
+          class="group bg-white p-4 rounded-[2.5rem] border border-pink-50 shadow-sm hover:shadow-2xl hover:shadow-blue-100 transition-all duration-500 hover:-translate-y-3"
+        >
+          <div
+            class="aspect-square bg-blue-100 rounded-[2rem] mb-5 overflow-hidden"
+          >
+            <img
+              src="Galeri/steling.jpeg"
+              alt="steling"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+          <h3 class="font-bold text-slate-800 px-2 text-lg">Steling</h3>
+          <p class="text-xs text-slate-500 px-2 pb-2">Foto Steling.</p>
+        </div>
+
+        <div
+          class="group bg-white p-4 rounded-[2.5rem] border border-pink-50 shadow-sm hover:shadow-2xl hover:shadow-amber-100 transition-all duration-500 hover:-translate-y-3"
+        >
+          <div
+            class="aspect-square bg-amber-100 rounded-[2rem] mb-5 overflow-hidden"
+          >
+            <img
+              src="Galeri/kucingmiw.jpeg"
+              alt="kucing miw"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+          <h3 class="font-bold text-slate-800 px-2 text-lg">Kucing Miw</h3>
+          <p class="text-xs text-slate-500 px-2 pb-2">Foto kucing miw.</p>
+        </div>
+
+        <div
+          class="group bg-white p-4 rounded-[2.5rem] border border-pink-50 shadow-sm hover:shadow-2xl hover:shadow-emerald-100 transition-all duration-500 hover:-translate-y-3"
+        >
+          <div
+            class="aspect-square bg-emerald-100 rounded-[2rem] mb-5 overflow-hidden"
+          >
+            <img
+              src="Galeri/jesika.jpeg"
+              alt="Jesicca Waterpark"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+          <h3 class="font-bold text-slate-800 px-2 text-lg">
+            Jesicca Waterpark
+          </h3>
+          <p class="text-xs text-slate-500 px-2 pb-2">
+            Foto Jesicca Waterpark.
+          </p>
+        </div>
+
+        <script>
+          const categories = [
+            {
+              name: "Sore",
+              color: "hover:shadow-orange-100",
+              img: "Galeri/joging.jpeg",
+            },
+            {
+              name: "Kartu",
+              color: "hover:shadow-indigo-100",
+              img: "Galeri/kartu.jpeg",
+            },
+            {
+              name: "Kos Renita",
+              color: "hover:shadow-cyan-100",
+              img: "Galeri/kosren.jpeg",
+            },
+            {
+              name: "Steling 2",
+              color: "hover:shadow-slate-200",
+              img: "Galeri/steling2.jpeg",
+            },
+            {
+              name: "H&M",
+              color: "hover:shadow-lime-100",
+              img: "Galeri/hnm.jpeg",
+            },
+            {
+              name: "Totoro",
+              color: "hover:shadow-fuchsia-100",
+              img: "Galeri/totoro.jpeg",
+            },
+            {
+              name: "Wizz",
+              color: "hover:shadow-sky-100",
+              img: "Galeri/wizz.jpeg",
+            },
+            {
+              name: "After Rain",
+              color: "hover:shadow-rose-100",
+              img: "Galeri/afterrain.jpeg",
+            },
+          ];
+
+          categories.forEach((item) => {
+            document.write(`
+              <div class="group bg-white p-4 rounded-[2.5rem] border border-pink-50 shadow-sm hover:shadow-xl ${item.color} transition-all duration-500 hover:-translate-y-3">
+                <div class="aspect-square rounded-[2rem] mb-5 overflow-hidden bg-slate-100">
+                  <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                </div>
+                <h3 class="font-bold text-slate-800 px-2 text-lg">${item.name}</h3>
+                <p class="text-xs text-slate-500 px-2 pb-2 italic">Foto ${item.name}.</p>
+              </div>
+            `);
+          });
+        </script>
+      </div>
+    </main>
+
+    <footer class="py-16 text-center">
+      <div class="max-w-xs mx-auto h-[1px] bg-pink-100 mb-8"></div>
+      <p class="text-slate-400 text-xs font-medium tracking-widest uppercase">
+        &copy; 2026 Wedelia Egy Azzahra — Pemrograman Web
+      </p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

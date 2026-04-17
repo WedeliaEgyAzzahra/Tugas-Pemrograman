@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to My Space</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap");
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#fff5f6] text-slate-800 min-h-screen flex flex-col justify-center items-center p-6"
+  >
+    <div
+      class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 opacity-30"
+    >
+      <div
+        class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-pink-300 rounded-full blur-[120px]"
+      ></div>
+      <div
+        class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-rose-200 rounded-full blur-[120px]"
+      ></div>
+    </div>
+
+    <header class="text-center mb-16">
+      <h1
+        class="text-3xl md:text-7xl font-extrabold tracking-tighter mb-4 bg-gradient-to-r from-rose-500 to-pink-400 bg-clip-text text-transparent"
+      >
+        Halloow! Welcome~
+      </h1>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl">
+      <a
+        href="index.html"
+        class="group bg-white border border-pink-100 p-8 rounded-3xl hover:border-rose-300 transition-all duration-300 shadow-xl shadow-pink-100/50"
+      >
+        <div
+          class="mb-4 text-4xl group-hover:rotate-12 transition-transform"
+        ></div>
+        <h2 class="text-2xl font-bold mb-2 text-slate-800">Blog</h2>
+        <p class="text-slate-500 text-sm">
+          Perkenalan + Kumpulan foto alias Galeri Wedelia.
+        </p>
+        <div
+          class="mt-6 text-rose-500 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center"
+        >
+          Buka Blog <span class="ml-2">→</span>
+        </div>
+      </a>
+
+      <a
+        href="cv.html"
+        class="group bg-white border border-pink-100 p-8 rounded-3xl hover:border-rose-300 transition-all duration-300 shadow-xl shadow-pink-100/50"
+      >
+        <div
+          class="mb-4 text-4xl group-hover:rotate-12 transition-transform"
+        ></div>
+        <h2 class="text-2xl font-bold mb-2 text-slate-800">Curriculum Vitae</h2>
+        <p class="text-slate-500 text-sm">Sekilas tentang profil saya.</p>
+        <div
+          class="mt-6 text-rose-500 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center"
+        >
+          Lihat CV <span class="ml-2">→</span>
+        </div>
+      </a>
+
+      <a
+        href="contact.html"
+        class="group bg-white border border-pink-100 p-8 rounded-3xl hover:border-rose-300 transition-all duration-300 shadow-xl shadow-pink-100/50"
+      >
+        <div
+          class="mb-4 text-4xl group-hover:rotate-12 transition-transform"
+        ></div>
+        <h2 class="text-2xl font-bold mb-2 text-slate-800">Kontak</h2>
+        <p class="text-slate-500 text-sm">
+          Beberapa akun sosial untuk menghubungi saya.
+        </p>
+        <div
+          class="mt-6 text-rose-500 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center"
+        >
+          Hubungi <span class="ml-2">→</span>
+        </div>
+      </a>
+    </div>
+  </body>
+</html>
